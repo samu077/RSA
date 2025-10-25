@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crittografia </title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+  <h1 id="titolo">🔒 Simulatore firma digitale RSA</h1>
+  <div class="card">
+    <h4 class="card-header">1️⃣ Generazione chiavi RSA</h4>
+    <div class="card-body">
+      <button onclick="GeneraChiavi()" class="btn btn-primary">Genera Chiavi</button>
+    </div>
+    <div class="showText"></div>
+  </div>
+
+  <div class="card">
+    <h4 class="card-header">2️⃣ Firma del Messaggio</h4>
+    <div class="card-body">
+      <label for="frase" >Messaggio da firmare: </label>
+      <br>
+      <input type="text" name="frase" id="tMessaggioFirmare">
+      <br>
+      <br>
+      <button onclick="FirmaMessaggio()" class="btn btn-primary">Firma il messaggio</button>
+    </div>
+    <div class="showText"></div>
+  </div>
+
+  <div class="card">
+    <h4 class="card-header">3️⃣ Verifica della Firma</h4>
+    <div class="card-body">
+      <label for="frase" >Messaggio ricevuto: </label>
+      <br>
+      <input type="text" name="frase" id="tMessaggioRicevuto">
+      <br>
+      <label for="firmaRicevuta" >Firma Ricevuta: </label>
+      <br>
+      <input type="text" name="frase" id="tFirma" readonly>
+      <br>
+      <br>
+      <button onclick="verificaFirma()" class="btn btn-primary">Firma il messaggio</button>
+    </div>
+    <div class="showText"></div>
+  </div>
+
+
+</body>
+
+</html>
